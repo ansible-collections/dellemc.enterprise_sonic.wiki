@@ -1,7 +1,9 @@
 Welcome to the dellemc.enterprise_sonic wiki!
-# Branching
 
-## "1.x" branch: Support for Dell Enterprise SONiC "3.x" Releases: 
+# Branching strategy overview
+
+## `1.x` branch: Support for Dell Enterprise SONiC "3.x" Releases: 
+
 This branch provides Ansible support for Dell Enterprise SONiC features deployed in SONiC releases from 3.0 - 3.5 (including minor releases within each of the "major" 3.x releases). Bug fixes for existing functionality and minor functionality enhancements will also be provided on this branch.
 * Current content: (Release 1.1.0)
     * Resource  modules (listed below) providing REST API support for an initial "high priority" subset of configuration commands deployed in Dell SONiC Enterprise 3.x releases.
@@ -31,7 +33,7 @@ This branch provides Ansible support for Dell Enterprise SONiC features deployed
         * sonic_vrfs
         * sonic_vxlans
 
-## "main" (development) branch: (initial branch for 2.x releases)
+## `main` (development) branch: (initial branch for 2.x releases)
 This branch provides Ansible REST API support for Dell Enterprise SONiC features deployed in SONiC releases with "4.x.y" release numbers, starting with SONiC 4.0.0. Additional new resource module support for Ansible-based REST APIs and major feature enhancements will also be provided on this branch, along with bug fixes for existing functionality.
 
 # Roadmap: Upcoming Releases and Proposed Content
