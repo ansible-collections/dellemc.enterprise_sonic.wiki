@@ -6,7 +6,7 @@
     * REST API support for BGP neighbor "authorization password" and "description" attributes
     * Bug fix for handling of CLI commands (exec or configuration) involving a "prompt" and "answer" sequence
 
-* Release 2.0.0: (SONiC Enterprise 4.0 support)
+* Release 2.0.0: (Enterprise SONiC 4.0 support)
     * OC Yang compliant REST APIs
     * Additional configuration attributes for BGP
     * "Prefix list" resource module and related BGP configuration commands
@@ -14,7 +14,7 @@
     * NTP resource module
     * Bug fixes for already existing functionality
 
-* Release 2.1.0: (SONiC Enterprise 4.1 support)
+* Release 2.1.0: (Additional feature support)
     * Route Map resource module and related BGP configuration commands
     * Syslog resource  module
     * "Management VRF" resource module
