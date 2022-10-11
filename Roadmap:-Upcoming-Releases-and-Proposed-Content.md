@@ -1,5 +1,3 @@
-# Roadmap: Upcoming Releases and Proposed Content
-
 ## Upcoming releases:
 
 * Release 1.1.1: (bug fixes and minor functionality enhancements)
