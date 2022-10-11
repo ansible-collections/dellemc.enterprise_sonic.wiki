@@ -1,4 +1,4 @@
-## Upcoming releases:
+## Current releases:
 
 * Release 1.1.1: (bug fixes and minor functionality enhancements)
     * REST API support for BGP neighbor "authorization password" and "description" attributes
@@ -11,6 +11,8 @@
     * "Static routes" resource module
     * NTP resource module
     * Bug fixes for already existing functionality
+
+## Upcoming releases:
 
 * Release 2.1.0: (Additional feature support)
     * Route Map resource module and related BGP configuration commands
