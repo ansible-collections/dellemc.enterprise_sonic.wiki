@@ -11,3 +11,6 @@
 # Execution method 2  (native package installation):
 * ansible-test units --python <python version> --coverage --requirements
 * ansible-test coverage report
+
+# Additional information on running Unit Tests
+https://docs.ansible.com/ansible/latest/dev_guide/testing_units.html#running-tests
