@@ -13,7 +13,9 @@
 * ansible-test units --python `python version` --coverage --requirements
 * ansible-test coverage report
 
-NOTE: An example value for the `python version` value is "3.10"
+-------------------------
+
+NOTE: An example value for the `python version` value in the above execution methods is "3.10"
 
 # Additional information on running Unit Tests
 https://docs.ansible.com/ansible/latest/dev_guide/testing_units.html#running-tests
