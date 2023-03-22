@@ -17,8 +17,11 @@
 * Release 2.1.0: (Additional feature support)
     * Route Map resource module and related BGP configuration commands
     * Syslog resource  module
-    * "Management VRF" resource module
-    * Support for the "--diff" option in Ansible playbook CLI invocation
-    * Vlan range support for playbooks
+    * "Management VRF" configuration support
+    * Vlan range support for l2_interfaces
     * Playbook support for "Replaced" and "Overidden" state options
     * BGP L2VPN EVPN RD/RT configuration support
+
+* Release 2.2.0: (Additional feature support)
+    * Support for the "--diff" option in Ansible playbook CLI invocation
+    * Vlan range support for additional resource modules (vlans, mclag)
