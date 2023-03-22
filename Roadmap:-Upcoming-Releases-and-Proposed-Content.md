@@ -16,7 +16,7 @@
 
 * Release 2.1.0: (Additional feature support)
     * Route Map resource module and related BGP configuration commands
-    * Syslog resource  module
+    * Syslog ("Logging") resource  module
     * "Management VRF" configuration support
     * Vlan range support for l2_interfaces
     * Playbook support for "Replaced" and "Overidden" state options
