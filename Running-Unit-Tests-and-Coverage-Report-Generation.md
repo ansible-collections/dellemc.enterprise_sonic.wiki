@@ -1,6 +1,8 @@
 # Prerequisites
 * Install the collection version to be tested.
 * Install Docker if you wish to use the "docker" method. For Ubuntu, you can use the following instructions for this: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+* For OpenSuse (Leap), the following instructions can be used: https://www.linuxtechi.com/install-docker-on-opensuse-leap/
+
 * cd to the ansible collection installation root directory   (e.g. "cd ~/.ansible/collections/ansible_collections/dellemc/enterprise_sonic")
 
 
