@@ -9,11 +9,11 @@
 # Execution method 1 (using docker)
 * ansible-test units --python `python version` --coverage --docker
 * ansible-test coverage combine --export tests/output/coverage/
-* ansible-test coverage report | tee <output file name>
+* ansible-test coverage report | tee \<output file name\>
 
 # Execution method 2  (native package installation):
 * ansible-test units --python `python version` --coverage --requirements
-* ansible-test coverage report | tee <output file name>
+* ansible-test coverage report | tee \<output file name\>
 
 -------------------------
 
