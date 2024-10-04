@@ -6,7 +6,7 @@
 * cd to the ansible collection installation root directory   (e.g. "cd ~/.ansible/collections/ansible_collections/dellemc/enterprise_sonic")
 
 # Running sanity tests
-* ansible-tests sanity [--docker]
+* ansible-test sanity [--docker]
 
 # Running Unit and Coverage tests: Execution method 1 (using docker)
 * ansible-test units --python `python version` --coverage --docker
