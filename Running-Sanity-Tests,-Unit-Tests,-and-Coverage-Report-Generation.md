@@ -10,7 +10,6 @@
 
 # Running Unit and Coverage tests: Execution method 1 (using docker)
 * ansible-test units --python `python version` --coverage --docker
-* ansible-test coverage combine --export tests/output/coverage/
 * ansible-test coverage report | tee \<output file name\>
 
 # Running Unit and Coverage tests: Execution method 2  (native package installation):
